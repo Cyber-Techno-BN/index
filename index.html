@@ -106,9 +106,13 @@ nav{position:fixed;top:0;width:100%;z-index:1000;padding:14px 5%;display:flex;ju
   line-height:.85;letter-spacing:6px;
   color:var(--text);
   text-shadow:5px 5px 0 var(--red),-1px -1px 0 var(--midblue);
-  opacity:0;animation:heroNameIn 1s 4.5s cubic-bezier(.22,1,.36,1) forwards;
+  opacity:0;animation:heroNameIn 1s 4.5s cubic-bezier(.22,1,.36,1) forwards, adorableGlow 2.5s infinite alternate 5s;
 }
 @keyframes heroNameIn{from{opacity:0;transform:translateY(70px) skewX(-6deg) scale(.9);}to{opacity:1;transform:none;}}
+@keyframes adorableGlow {
+  0% { text-shadow:5px 5px 0 var(--red), -1px -1px 0 var(--midblue), 0 0 30px #ff6666; }
+  100% { text-shadow:5px 5px 0 var(--red), -1px -1px 0 var(--midblue), 0 0 60px #ffaaaa, 0 0 20px #f9c74f; }
+}
 .hero-name .r{color:var(--red);}
 .hero-role{font-family:'Share Tech Mono',monospace;font-size:clamp(.82rem,2vw,1.05rem);color:var(--yellow);margin:20px 0 22px;letter-spacing:3px;opacity:0;animation:up .7s 4.8s forwards;}
 .hero-desc{color:var(--muted);line-height:1.9;font-size:.97rem;max-width:500px;opacity:0;animation:up .7s 5s forwards;}
@@ -363,7 +367,7 @@ footer{background:var(--dark);padding:34px 5%;text-align:center;border-top:1px s
      NAV
 ══════════════════════════════════════════ -->
 <nav>
-  <div class="nav-logo">BB<span>.</span></div>
+  <div class="nav-logo">CYBER TECHNO<span>.</span></div>
   <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -538,6 +542,24 @@ footer{background:var(--dark);padding:34px 5%;text-align:center;border-top:1px s
         <div class="proj-title">FLUTTER MOBILE APP</div>
         <div class="proj-desc">Multi-screen cross-platform mobile application with Flutter and Dart. Structured UI components, smooth navigation and backend data connectivity.</div>
         <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Cross-Platform</span><span class="ptag">Mobile UI</span></div>
+      </div>
+    </div>
+    <!-- Project 4 - NEW -->
+    <div class="proj-card rv d3">
+      <div class="proj-lbl">REAL-TIME</div>
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0033 0%,#002b4d 100%);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="rgba(0,229,255,0.5)" stroke-width="1.2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01"/><path d="M12 10h.01"/><path d="M16 10h.01"/>
+        </svg>
+        <div class="proj-overlay">
+          <a href="https://github.com/Cyber-Techno-BN" target="_blank" class="pl"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GITHUB</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">// 004</div>
+        <div class="proj-title">CHAT APPLICATION</div>
+        <div class="proj-desc">Real‑time chat app with Node.js, Socket.IO and React. Supports private rooms, live typing indicators and message history. Demonstrates full‑stack real‑time communication.</div>
+        <div class="proj-tags"><span class="ptag">Node.js</span><span class="ptag">Socket.IO</span><span class="ptag">React</span><span class="ptag">WebSockets</span></div>
       </div>
     </div>
   </div>
